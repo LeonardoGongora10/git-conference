@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-#Mi primer Request - 69246 - Gongora
+#Mi primer Request - 69246 - Leonardo Ivan Gongora Us
 """
 CALCULADORA MODULAR - Taller de Git
 Interfaz por consola con funciones separadas en módulos
